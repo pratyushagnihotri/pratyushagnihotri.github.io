@@ -90,6 +90,11 @@ Academic Services
 ======
 
 <ul>
+<li><strong>2027</strong>
+    <ul>
+      <li><strong>PC Member:</strong> BTW Demo Track, TPCTC@VLDB</li>
+    </ul>
+  </li>
   <li><strong>2026</strong>
     <ul>
       <li><strong>PC Member:</strong> EDBT Demo Track, TPCTC@VLDB</li>
